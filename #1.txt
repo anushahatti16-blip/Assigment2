@@ -1,0 +1,16 @@
+Started by user Anusha Hatti
+Running as SYSTEM
+Building in workspace C:\ProgramData\Jenkins\.jenkins\workspace\JavaBuildProject
+[JavaBuildProject] $ cmd /c call C:\Windows\TEMP\jenkins2592232092190919822.bat
+
+C:\ProgramData\Jenkins\.Jenkins\workspace\JavaBuildProject>echo Hello World! 
+Hello World!
+
+C:\ProgramData\Jenkins\.jenkins\workspace\JavaBuildProject>echo Welcome to Jenkins 
+Welcome to Jenkins
+
+C:\ProgramData\Jenkins\.jenkins\workspace\JavaBuildProject>echo My first Jenkins project 
+My first Jenkins project
+
+C:\ProgramData\Jenkins\.jenkins\workspace\JavaBuildProject>exit 0 
+Finished: SUCCESS
